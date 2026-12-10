@@ -213,7 +213,7 @@ The newer documentation-control layer applies the same rule to public claims: an
 
 - [Evidence Interpretation Contract](EVIDENCE_INTERPRETATION.md)
 - [Nexus Proof Runtime](https://github.com/ChrisCanadian/nexus-proof-runtime)
-- [Live Runtime Acceptance Rig](https://github.com/ChrisCanadian/Live-Runtime-Acceptance-Rig)
+- Live Runtime Acceptance Rig (private; see the public evidence index)
 - [Process Architecture Evidence Status](../process-architecture/EVIDENCE_STATUS.md)
 - [Current Public Snapshot](CURRENT_PUBLIC_SNAPSHOT.md)
 - [Reconciliation and Publication Control](RECONCILIATION_CONTROL.md)

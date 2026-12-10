@@ -5,7 +5,7 @@
 **Applicable controlled documents:** [CTRL-200](../controls/CTRL-200-ANALYSIS-QUALITY.md)  
 **Decision-receipt control revision:** **V5 GAP — not yet claimed as runtime-bound**  
 **Evidence status:** CURRENT-PROD PATTERN · V5 CODE-BACKED · V5 ACCEPTANCE-TESTED  
-**Evidence snapshot:** [PA-EVIDENCE-001](../EVIDENCE_STATUS.md) · production `2514a113…` · V5 `cea8d9c…` · CI `32967121290` PASS  
+**Evidence snapshot:** [PA-EVIDENCE-001](../EVIDENCE_STATUS.md) · production `NEXUS-PROD-20260814` · V5 `NEXUS-V5-STAGING-20260826` · CI `NEXUS-V5-QUALIFICATION-RECORD` PASS  
 **Capability basis:** CAP-006 NLP turn state; CAP-014–018 learning/adaptation responsibilities
 
 [↑ 000 Governed Turn](./000-GOVERNED-TURN.md) · [← Receiving & Trust Boundary](./RECEIVING-TRUST-BOUNDARY.md) · [→ Context Acquisition & Kitting](./CONTEXT-ACQUISITION-KITTING.md)

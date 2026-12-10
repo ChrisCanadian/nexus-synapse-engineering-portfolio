@@ -95,14 +95,14 @@ The public portfolio does not disclose private thresholds, exact subsystem inter
 
 *Older public conceptual synthesis of the shift toward explicit runtime oversight. It should not be read as a literal current deployment graph or as superseding the version-controlled Process Architecture release.*
 
-## The seven public repositories
+## Public references and historical validation work
 
-The private Nexus runtime is not published. Instead, seven bounded repositories expose selected engineering responsibilities and historical lineage:
+The private Nexus runtime is not published. Instead, bounded reference repositories expose selected engineering responsibilities and historical lineage:
 
 | Repository | Plain-language problem |
 |---|---|
 | [Nexus Proof Runtime](https://github.com/ChrisCanadian/nexus-proof-runtime) | Do not let an AI's statement that something happened count as proof that it happened. |
-| [Live Runtime Acceptance Rig](https://github.com/ChrisCanadian/Live-Runtime-Acceptance-Rig) | Test the real target and durable effect, not just whether a test script returned success. |
+| [Structured State Reconstruction](https://github.com/ChrisCanadian/structured-state-reconstruction) | A bounded public reference for assembling explicit operating context before inference. |
 | [Nexus Mode Card Creator](https://github.com/ChrisCanadian/nexus-mode-card-creator) | Turn desired AI behavior into a reusable profile without confusing behavior with authority. |
 | [Nexus Memory Kernel](https://github.com/ChrisCanadian/Nexus-Memory-Kernel) | Make memory scoped, correctable, traceable, and persistent rather than simply "remember everything." |
 | [Nexus Black-Box Validation Gateway](https://github.com/ChrisCanadian/nexus-blackbox-validation-gateway) | Let outsiders challenge a closed runtime without publishing the private implementation. |
@@ -207,3 +207,5 @@ That reference preserves its stated August 14, 2026 deployed-code/read-only-stat
 - [Production Evidence Status](PRODUCTION_EVIDENCE_STATUS.md)
 - [Public Technical Reference v1.1](reference/NEXUS_PUBLIC_TECHNICAL_REFERENCE_v1_1.md)
 - [Glossary](GLOSSARY.md)
+
+**Historical validation work:** Live Runtime Acceptance Rig is currently private. Its generic verification contribution remains described in the portfolio case study; applicable rights in historical public Apache-2.0 releases are preserved.

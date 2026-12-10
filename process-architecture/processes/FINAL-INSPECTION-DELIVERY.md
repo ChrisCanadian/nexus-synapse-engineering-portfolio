@@ -5,7 +5,7 @@
 **Applicable controlled documents:** [CTRL-700](../controls/CTRL-700-RESPONSE-RELEASE.md)  
 **Decision-receipt control revision:** **V5 GAP — not yet claimed as runtime-bound**  
 **Evidence status:** CURRENT-PROD PATTERN · V5 CODE-BACKED · V5 ACCEPTANCE-TESTED · V5 HARDENING  
-**Evidence snapshot:** [PA-EVIDENCE-001](../EVIDENCE_STATUS.md) · production `2514a113…` · V5 `cea8d9c…` · CI `32967121290` PASS  
+**Evidence snapshot:** [PA-EVIDENCE-001](../EVIDENCE_STATUS.md) · production `NEXUS-PROD-20260814` · V5 `NEXUS-V5-STAGING-20260826` · CI `NEXUS-V5-QUALIFICATION-RECORD` PASS  
 **Capability basis:** CAP-033 self-correction; CAP-034 trust calibration; CAP-035 inspector; CAP-036 frontend rendering
 
 [↑ 000 Governed Turn](./000-GOVERNED-TURN.md) · [← Tool Workcell & Proof](./TOOL-WORKCELL-PROOF.md) · [→ Transaction Close & Async Continuity](./TRANSACTION-CLOSE-ASYNC-CONTINUITY.md)

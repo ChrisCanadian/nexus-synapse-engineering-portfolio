@@ -1,5 +1,7 @@
 # Nexus Synapse — Current Public Snapshot
 
+**December 10, 2026 publication update:** the earlier reconciliation and evidence dates below remain historical. Current public source checks exclude private production, V5 and LRAR coordinates. LRAR is now private. Licensing/documentation updates do not upgrade any runtime qualification. See [Public Evidence Index](PUBLIC_EVIDENCE_INDEX.md).
+
 **Snapshot date:** 2026-08-26  
 **Classification:** PUBLIC-SAFE  
 **Purpose:** pin the repository/evidence revisions used by the latest public-documentation reconciliation  
@@ -26,17 +28,17 @@ The evidence states are claim dimensions, not one mutually exclusive project mat
 
 | Surface | Pinned revision / evidence | Interpretation |
 |---|---|---|
-| Current production runtime code | `ChrisCanadian/nexus-synapse-runtime@2514a11366f8e7f345bb854c0cfaee8c7b40dddd` | Production parity/code reference. The existing runtime is separately evidenced as deployed/reachable; stronger behavioral, durability, and certification claims remain claim-specific. |
-| V5 authoritative working/qualified line | `reconstruction/cloud-benchmark-wrapup-20260824` at reconciled head `3c155d1abfbc3945da84c432bb6901212e6a8975` | Current V5 working/qualified evidence anchor used by Process Architecture v0.7. |
-| V5 current-head CI evidence | GitHub Actions run `32991544397` — `success` | Green validation and container evidence across the current V5 head. Code/test qualification remains distinct from deployment activation. |
-| V5 accepted staging release | `cea8d9c3cea1c17b4cffc0a70f195582fedd5fb5`; protected Actions run `32967673812` | `build-test-image`, `validate`, `prod-parity-gate`, and `deploy-test` succeeded; `deploy-production` was skipped. Supports **STAGING ACTIVATED**, not production activation or durability. |
+| Current production runtime code | `private production source / NEXUS-PROD-20260814` | Production parity/code reference. The existing runtime is separately evidenced as deployed/reachable; stronger behavioral, durability, and certification claims remain claim-specific. |
+| V5 authoritative working/qualified line | `private V5 qualification line` at reconciled head `NEXUS-V5-QUALIFIED-20260826` | Current V5 working/qualified evidence anchor used by Process Architecture v0.7. |
+| V5 current-head CI evidence | GitHub Actions run `NEXUS-V5-QUALIFICATION-RECORD` — `success` | Green validation and container evidence across the current V5 head. Code/test qualification remains distinct from deployment activation. |
+| V5 accepted staging release | `NEXUS-V5-STAGING-20260826`; protected Actions run `NEXUS-V5-QUALIFICATION-RECORD` | `build-test-image`, `validate`, `prod-parity-gate`, and `deploy-test` succeeded; `deploy-production` was skipped. Supports **STAGING ACTIVATED**, not production activation or durability. |
 
 ## Public bounded repositories
 
 | Repository | Audited / reconciled head | Reconciliation result |
 |---|---|---|
 | Nexus Proof Runtime | `8660a3c3477d64fe203d5cda8335bbd367c5df9d` | **CORRECTED** — README/checklist no longer describe published `v0.1.1` as a pending release candidate. |
-| Live Runtime Acceptance Rig | `db87ff7fb61932379a366fea94035f3134602d4b` | **CURRENT** — README/package/release state is consistent at `v0.1.1`; framework-success vs target-acceptance boundaries remain explicit. |
+| Live Runtime Acceptance Rig | `NEXUS-LRAR-HISTORICAL-V011` | **CURRENT** — README/package/release state is consistent at `v0.1.1`; framework-success vs target-acceptance boundaries remain explicit. |
 | Nexus Mode Card Creator | `468cae066142a73edfc4e9845f4dfd8a2e9e2ccc` | **CURRENT** — package is `0.1.2`; bounded authoring scope remains explicit. Historical “pre-release exercise” wording correctly describes when that exercise occurred. |
 | Nexus Memory Kernel | `a29bdb88f9569ac416522261deabe27f50226916` | **CURRENT** — README/package agree at `0.1.0`; public reference-kernel boundary remains explicit. |
 | Nexus Black-Box Validation Gateway | `8dbfc04d40ba068cfd2d0d32a7228ac705db307e` | **CURRENT** — package/README agree at `0.2.0`; failed August 18 fixed-invariant result remains controlling, separate unseen challenge pass remains separate. |
@@ -125,3 +127,13 @@ This snapshot should be refreshed immediately if any of the following changes ma
 - validation/benchmark result that changes a claim ceiling.
 
 See [Evidence Interpretation Contract](EVIDENCE_INTERPRETATION.md) and [Reconciliation and Publication Control](RECONCILIATION_CONTROL.md).
+
+## December 10 licensing publication heads
+
+These source updates change licensing, rights records or package metadata only. They do not replace the dated runtime evidence above or establish new qualification.
+
+| Public repository | Licensing publication commit |
+|---|---|
+| nexus-mode-card-creator | `228b440c02033f8c139e9a1f0b53abfe93676e05` |
+| OpenAI-compatible-router | `59e72053f86dc6e481268b12321702de411930ef` |
+| nexus-blackbox-validation-gateway | `1b6b4f8cf74ade79f4cdcbd55f8326f0bcf35140` |

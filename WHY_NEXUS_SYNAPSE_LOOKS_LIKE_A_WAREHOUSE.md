@@ -271,7 +271,7 @@ That change affects observability, tool execution, testing, and the claim langua
 ### Inspect the engineering
 
 - [Nexus Proof Runtime](https://github.com/ChrisCanadian/nexus-proof-runtime)
-- [Live Runtime Acceptance Rig](https://github.com/ChrisCanadian/Live-Runtime-Acceptance-Rig)
+- Live Runtime Acceptance Rig (private; see the public evidence index)
 - [Nexus Black-Box Validation Gateway](https://github.com/ChrisCanadian/nexus-blackbox-validation-gateway)
 - [Verification and Evidence](docs/VERIFICATION_AND_EVIDENCE.md)
 

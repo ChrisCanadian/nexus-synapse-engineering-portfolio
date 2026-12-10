@@ -22,10 +22,10 @@ Current headline:
 
 ## Evidence/configuration anchors
 
-- Current-production pattern/parity reference: `ChrisCanadian/nexus-synapse-runtime@2514a11366f8e7f345bb854c0cfaee8c7b40dddd`
-- V5 working/qualified head: `ChrisCanadian/nexus-v5-reconstruction@3c155d1abfbc3945da84c432bb6901212e6a8975`
-- V5 current-head qualification: Actions run `32991544397`
-- Accepted V5 staging release: `cea8d9c3cea1c17b4cffc0a70f195582fedd5fb5`, protected run `32967673812`
+- Current-production pattern/parity reference: `private production source / NEXUS-PROD-20260814`
+- V5 working/qualified head: `private V5 source / NEXUS-V5-QUALIFIED-20260826`
+- V5 current-head qualification: Actions run `NEXUS-V5-QUALIFICATION-RECORD`
+- Accepted V5 staging release: `NEXUS-V5-STAGING-20260826`, protected run `NEXUS-V5-QUALIFICATION-RECORD`
 - Process Architecture Evidence Status: [`PA-EVIDENCE-001`](./EVIDENCE_STATUS.md)
 - Control Traceability Matrix: [`CONTROL_TRACEABILITY.md`](./traceability/CONTROL_TRACEABILITY.md)
 - Governing Control Register: [`PA-CTRL-000`](./controls/CONTROL_REGISTER.md)

@@ -247,7 +247,7 @@ These are bounded public artifacts, not modular pieces of a public Nexus clone.
 - **Nexus Proof Runtime** — receipt-backed authorization/execution/evidence reference kernel  
   https://github.com/ChrisCanadian/nexus-proof-runtime
 - **Live Runtime Acceptance Rig** — exercises real boundaries and verifies durable effects  
-  https://github.com/ChrisCanadian/Live-Runtime-Acceptance-Rig
+  private source (see PUBLIC_EVIDENCE_INDEX)
 - **Nexus Mode Card Creator** — bounded behavioral-profile authoring  
   https://github.com/ChrisCanadian/nexus-mode-card-creator
 - **Nexus Memory Kernel** — scoped persistence, recall, correction/supersession, provenance  

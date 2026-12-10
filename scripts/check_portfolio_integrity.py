@@ -198,15 +198,14 @@ def check_traceability_registry() -> list[str]:
         errors.append(f"traceability registry contains unregistered control(s): {', '.join(sorted(extra))}")
 
     snapshots = data.get("source_snapshots", {})
-    production_sha = snapshots.get("production_pattern", {}).get("sha", "")
-    if not SHA40.fullmatch(production_sha):
-        errors.append("traceability production_pattern.sha must be a full 40-character SHA")
-
-    v5 = snapshots.get("v5_working", {})
-    for field in ("working_head_sha", "code_checkpoint_sha", "ci_qualified_sha", "staging_accepted_sha"):
-        value = v5.get(field, "")
-        if not SHA40.fullmatch(value):
-            errors.append(f"traceability v5_working.{field} must be a full 40-character SHA")
+    for name in ("production_pattern", "v5_working"):
+        snapshot = snapshots.get(name, {})
+        if snapshot.get("access") != "private":
+            errors.append(f"traceability {name}: source must use a private evidence reference")
+        if not re.fullmatch(r"NEXUS-[A-Z0-9-]+", snapshot.get("evidence_id", "")):
+            errors.append(f"traceability {name}: invalid public evidence ID")
+    if not (ROOT / "docs/PUBLIC_EVIDENCE_INDEX.md").is_file():
+        errors.append("missing public evidence index")
 
     return errors
 

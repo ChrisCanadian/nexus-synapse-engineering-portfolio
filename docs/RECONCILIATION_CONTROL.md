@@ -15,7 +15,7 @@ There is no single source that is authoritative for every question.
 | Question | Primary evidence source |
 |---|---|
 | What is actually executing on the deployed production service? | live deployed evidence / runtime inspection when available |
-| What responsibilities exist in the current production code line? | `nexus-synapse-runtime` current production code + reconciled runtime audit |
+| What responsibilities exist in the current production code line? | `private production source` current production code + reconciled runtime audit |
 | What behavior must V5 preserve? | production parity obligations + accepted V5 scope/change decisions |
 | What exists in V5 code? | pinned V5 reconstruction commit |
 | What has been exercised in V5? | assertion-bearing tests, CI/workflow runs, acceptance evidence |
@@ -43,7 +43,7 @@ The changed claim should not wait for the weekly/monthly cycle.
 
 ### 2. Weekly drift scan
 
-Run a lightweight scan across the portfolio and seven public repositories for:
+Run a lightweight scan across the portfolio and public reference repositories for:
 
 - stale version numbers/tags;
 - `release candidate`, `planned`, `current`, `production`, `validated`, `tested`, `deployed`, `live`, or similar status language that no longer matches evidence;
@@ -61,7 +61,7 @@ Pin and review:
 
 1. current production code head / latest live-runtime receipt available;
 2. current V5 reconstruction head and relevant green/failing acceptance evidence;
-3. all seven public repository heads and latest published release metadata;
+3. all currently public reference repository heads and latest published release metadata;
 4. engineering portfolio head;
 5. process-architecture release/evidence snapshot;
 6. current public technical reference and evidence-status documents;
@@ -143,3 +143,7 @@ A reconciliation pass should leave one of three outcomes:
 - **REVIEW_REQUIRED** — evidence conflict or inaccessible source prevents a safe current claim.
 
 The current cross-repository state is recorded in [`CURRENT_PUBLIC_SNAPSHOT.md`](CURRENT_PUBLIC_SNAPSHOT.md).
+
+## Public and private source coordinates
+
+Current public scans use only `reconciliation/sources.json` public entries. Exact private production, V5 and LRAR mappings are retained in the owner’s private preservation archive. Public evidence IDs preserve the dated claim boundary; they do not constitute independent verification. See [Public Evidence Index](PUBLIC_EVIDENCE_INDEX.md).

@@ -69,14 +69,14 @@ That question appears in many domains:
 
 Nexus does not claim to solve every domain-specific requirement. The point is that the **runtime responsibility pattern** is recognizable outside AI engineering.
 
-## The seven public repositories in plain English
+## Public references and historical validation work in plain English
 
 Nexus Synapse itself remains private. The public repositories expose bounded ideas and one historical reconstruction that can be inspected without publishing the private runtime.
 
 | Public repository | Plain-language problem | Engineering responsibility |
 |---|---|---|
 | [**Nexus Proof Runtime**](https://github.com/ChrisCanadian/nexus-proof-runtime) | An AI saying "I did it" should not count as proof that something actually happened. | Separate proposal, authority, execution, receipts/artifacts, and claim verification. |
-| [**Live Runtime Acceptance Rig**](https://github.com/ChrisCanadian/Live-Runtime-Acceptance-Rig) | A test saying "success" is not enough if the real target did not actually change. | Exercise a real boundary, read durable state back, and retain evidence. |
+| [Structured State Reconstruction](https://github.com/ChrisCanadian/structured-state-reconstruction) | A bounded public reference for assembling explicit operating context before inference. | Typed sources, deterministic authority/budget composition and inspectable receipts; not private Nexus selection or tuning. |
 | [**Nexus Mode Card Creator**](https://github.com/ChrisCanadian/nexus-mode-card-creator) | People often know how they want an AI to behave but do not know how to express that as a reusable configuration. | Guided authoring of a portable behavioral profile without granting runtime authority. |
 | [**Nexus Memory Kernel**](https://github.com/ChrisCanadian/Nexus-Memory-Kernel) | Useful AI memory needs scope, correction, history, and provenance — not just "remember everything." | Scoped persistence, recall, correction/supersession, provenance, and bounded memory capabilities. |
 | [**Nexus Black-Box Validation Gateway**](https://github.com/ChrisCanadian/nexus-blackbox-validation-gateway) | How can outsiders challenge a closed system without receiving its private implementation? | Public challenge contracts, opaque target access, and sanitized observable evidence. |
@@ -150,3 +150,5 @@ If you want the full engineering view after that, continue with:
 - [Public Technical Reference v1.1](reference/NEXUS_PUBLIC_TECHNICAL_REFERENCE_v1_1.md)
 
 Return to the [portfolio README](../README.md).
+
+**Historical validation work:** Live Runtime Acceptance Rig is currently private. Its generic verification contribution remains described in the portfolio case study; applicable rights in historical public Apache-2.0 releases are preserved.

@@ -1,7 +1,7 @@
 # Current Production Responsibilities — Two-Minute Orientation
 
 **Latest retained deployed-production reconciliation used by this page:** August 14, 2026 read-only audit, supplemented where stated by later production-facing challenge evidence.  
-**Current production code reference used by the 2026-08-26 public reconciliation:** `nexus-synapse-runtime@2514a11366f8e7f345bb854c0cfaee8c7b40dddd`.
+**Current production code reference used by the 2026-08-26 public reconciliation:** `private production source / NEXUS-PROD-20260814`.
 
 This page is the shortest public-safe orientation to the **latest audited production responsibility chain**. “Current” here means the strongest retained production evidence currently published; it does not imply that every line below was re-observed live on August 26.
 

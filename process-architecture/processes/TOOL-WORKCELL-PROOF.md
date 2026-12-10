@@ -5,7 +5,7 @@
 **Applicable controlled documents:** [CTRL-600](../controls/CTRL-600-TOOL-AUTHORIZATION.md); [CTRL-610](../controls/CTRL-610-ARTIFACT-VERIFICATION.md)  
 **Decision-receipt control revision:** **V5 GAP — not yet claimed as runtime-bound**  
 **Evidence status:** CURRENT-PROD PATTERN · V5 CODE-BACKED · V5 ACCEPTANCE-TESTED · V5 HARDENING  
-**Evidence snapshot:** [PA-EVIDENCE-001](../EVIDENCE_STATUS.md) · production `2514a113…` · V5 `cea8d9c…` · CI `32967121290` PASS  
+**Evidence snapshot:** [PA-EVIDENCE-001](../EVIDENCE_STATUS.md) · production `NEXUS-PROD-20260814` · V5 `NEXUS-V5-STAGING-20260826` · CI `NEXUS-V5-QUALIFICATION-RECORD` PASS  
 **Capability basis:** CAP-020–024
 
 [↑ 000 Governed Turn](./000-GOVERNED-TURN.md) · [← Forklift & Inference Dispatch](./FORKLIFT-INFERENCE-DISPATCH.md) · [→ Final Inspection & Delivery](./FINAL-INSPECTION-DELIVERY.md)

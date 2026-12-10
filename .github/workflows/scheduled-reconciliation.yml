@@ -30,10 +30,8 @@ jobs:
     runs-on: ubuntu-latest
     env:
       GITHUB_TOKEN: ${{ github.token }}
-      # Optional fine-grained token with read-only Contents/Metadata access to
-      # nexus-synapse-runtime and nexus-v5-reconstruction. Without it, private
-      # checks are reported as PARTIAL rather than falsely passing.
-      NEXUS_RECONCILE_TOKEN: ${{ secrets.NEXUS_RECONCILE_TOKEN }}
+      # This public workflow checks public sources only. Private mappings and
+      # private-source reconciliation remain in the owner-controlled archive/workflow.
 
     steps:
       - name: Check out portfolio

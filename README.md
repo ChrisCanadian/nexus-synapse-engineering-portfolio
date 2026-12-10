@@ -1,5 +1,12 @@
 # Nexus Synapse Engineering Portfolio
 
+> **Publication update — December 10, 2026:** LRAR is currently private while its
+> generic reference and internal integration boundaries are reviewed. Historical
+> public releases retain their existing rights. The process map, story and dated
+> failures remain intentionally public. See [rights](RIGHTS.md),
+> [public boundary](PUBLIC_BOUNDARY.md), and [public evidence index](docs/PUBLIC_EVIDENCE_INDEX.md).
+
+
 ### From a stream overlay for my son to a model-agnostic AI runtime
 
 > **The model is not the system.**  
@@ -166,7 +173,7 @@ Nexus Synapse itself remains private. These seven repositories expose bounded, i
 | Repository | In plain English | Engineering view |
 |---|---|---|
 | [**Nexus Proof Runtime**](https://github.com/ChrisCanadian/nexus-proof-runtime) | An AI saying "I did it" should not count as proof that the action actually happened. | Authorization → execution → receipt/artifact → claim verification. |
-| [**Live Runtime Acceptance Rig**](https://github.com/ChrisCanadian/Live-Runtime-Acceptance-Rig) | A test returning "success" is not enough if the real target did not actually change. | Exercise a real boundary, verify durable effects, retain reviewable evidence. |
+| [Structured State Reconstruction](https://github.com/ChrisCanadian/structured-state-reconstruction) | A bounded public reference for assembling explicit operating context before inference. | Typed sources, deterministic authority/budget composition and inspectable receipts; not private Nexus selection or tuning. |
 | [**Nexus Mode Card Creator**](https://github.com/ChrisCanadian/nexus-mode-card-creator) | Turn how you want an AI to behave into a reusable profile without pretending the profile grants system authority. | Guided authoring → clarification → human confirmation → portable behavioral artifact. |
 | [**Nexus Memory Kernel**](https://github.com/ChrisCanadian/Nexus-Memory-Kernel) | Useful memory needs scope, corrections, history, and provenance — not just "remember everything." | Scoped persistence → recall → correction/supersession → provenance → bounded memory capabilities. |
 | [**Nexus Black-Box Validation Gateway**](https://github.com/ChrisCanadian/nexus-blackbox-validation-gateway) | Let outsiders challenge a closed runtime without giving them the private runtime. | Public challenge contracts → opaque target → sanitized observable evidence. |
@@ -473,7 +480,7 @@ The point is narrower:
 ### Seven public repositories
 
 - [Nexus Proof Runtime](https://github.com/ChrisCanadian/nexus-proof-runtime)
-- [Live Runtime Acceptance Rig](https://github.com/ChrisCanadian/Live-Runtime-Acceptance-Rig)
+- [Structured State Reconstruction](https://github.com/ChrisCanadian/structured-state-reconstruction)
 - [Nexus Mode Card Creator](https://github.com/ChrisCanadian/nexus-mode-card-creator)
 - [Nexus Memory Kernel](https://github.com/ChrisCanadian/Nexus-Memory-Kernel)
 - [Nexus Black-Box Validation Gateway](https://github.com/ChrisCanadian/nexus-blackbox-validation-gateway)
@@ -501,3 +508,4 @@ This portfolio is a living engineering record governed by **[Reconciliation and 
 Where current evidence changes, update the evidence status/claim ceiling first, then update the dependent summary. The latest pinned cross-repository reconciliation is recorded in **[Current Public Snapshot](docs/CURRENT_PUBLIC_SNAPSHOT.md)**.
 
 **Architecture can evolve. Evidence should remain traceable.**
+**Historical validation work:** Live Runtime Acceptance Rig is currently private. Its generic verification contribution remains described in the portfolio case study; applicable rights in historical public Apache-2.0 releases are preserved.

@@ -20,9 +20,9 @@
 
 ## Evidence snapshot used by this release
 
-- **Current-production parity source:** `ChrisCanadian/nexus-synapse-runtime@2514a11366f8e7f345bb854c0cfaee8c7b40dddd`
-- **V5 reconstruction code snapshot:** `ChrisCanadian/nexus-v5-reconstruction@cea8d9c3cea1c17b4cffc0a70f195582fedd5fb5`
-- **V5 CI / behavioral-failure / container evidence:** workflow run `32967121290` — `success`
+- **Current-production parity source:** `private production source / NEXUS-PROD-20260814`
+- **V5 reconstruction code snapshot:** `private V5 source / NEXUS-V5-STAGING-20260826`
+- **V5 CI / behavioral-failure / container evidence:** workflow run `NEXUS-V5-QUALIFICATION-RECORD` — `success`
 - **Controlled V5 dogfood activation:** separate operational claim; not implied by the map.
 
 ## Critical claim ceiling

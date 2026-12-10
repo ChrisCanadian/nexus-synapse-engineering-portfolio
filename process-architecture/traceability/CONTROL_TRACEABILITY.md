@@ -38,16 +38,16 @@ This deliberately separates **working revision**, **qualified revision**, and **
 ### Current production pattern / parity oracle
 
 - Repository: `ChrisCanadian/nexus-synapse-runtime`
-- `main`: `2514a11366f8e7f345bb854c0cfaee8c7b40dddd`
+- `main`: `NEXUS-PROD-20260814`
 - Role: exercised production responsibility-pattern / parity source.
 
 ### V5 target reconstruction
 
-- Active working branch: `reconstruction/cloud-benchmark-wrapup-20260824`
-- Current working/handoff head: `3c155d1abfbc3945da84c432bb6901212e6a8975`
-- Code checkpoint named by that handoff: `cea8d9c3cea1c17b4cffc0a70f195582fedd5fb5`
-- Current-head CI qualification: run `32991544397` — success.
-- Accepted staging release: `cea8d9c3cea1c17b4cffc0a70f195582fedd5fb5`, protected run `32967673812` — accepted on `test.nexussynapse.app`.
+- Active working branch: `private V5 qualification line`
+- Current working/handoff head: `NEXUS-V5-QUALIFIED-20260826`
+- Code checkpoint named by that handoff: `NEXUS-V5-STAGING-20260826`
+- Current-head CI qualification: run `NEXUS-V5-QUALIFICATION-RECORD` — success.
+- Accepted staging release: `NEXUS-V5-STAGING-20260826`, protected run `NEXUS-V5-QUALIFICATION-RECORD` — accepted on `private staging environment`.
 - Production changed by that staging release: **false**.
 
 The accepted staging run included the gated CI/container path, immutable release build, protected test-VM deployment, public HTTPS smoke, authenticated staging chat/persistence acceptance, and release acceptance. That supports **STAGING ACTIVATED**, not production deployment or long-duration durability.

@@ -156,7 +156,7 @@
       "claim": "Live Runtime Acceptance Rig v0.1.1 is a reusable live-boundary acceptance framework with durable readback and retained evidence, not a Nexus subsystem.",
       "evidence_state": "TESTED",
       "claim_ceiling": "Framework execution success does not itself certify a target or convert a failed target invariant into PASS.",
-      "sources": ["https://github.com/ChrisCanadian/Live-Runtime-Acceptance-Rig", "case-studies/acceptance-rig.md"]
+      "sources": ["docs/PUBLIC_EVIDENCE_INDEX.md", "case-studies/acceptance-rig.md"]
     },
     {
       "id": "mode_card.authoring_boundary",

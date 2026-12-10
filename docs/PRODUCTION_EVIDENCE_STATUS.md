@@ -2,7 +2,7 @@
 
 **Latest retained deployed-production audit used here:** August 14, 2026 read-only inspection.  
 **Later production-facing diagnostic evidence included here:** August 18, 2026 black-box deployed-target campaign.  
-**Current production code reference used by the 2026-08-26 reconciliation:** `nexus-synapse-runtime@2514a11366f8e7f345bb854c0cfaee8c7b40dddd`.
+**Current production code reference used by the 2026-08-26 reconciliation:** `private production source / NEXUS-PROD-20260814`.
 
 This page answers the evidence question the portfolio is designed to make visible:
 
