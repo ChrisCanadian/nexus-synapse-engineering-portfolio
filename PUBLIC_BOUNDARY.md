@@ -6,13 +6,13 @@ The public package that this portfolio is built from was explicitly scoped as a 
 
 ## Public material may include
 
-- high-level architecture;
+- high-level architecture and the intentionally published process maps;
 - architectural evolution and named epochs;
 - public-safe diagrams;
 - historical design artifacts;
 - evidence categories and verification methodology;
 - bounded reference implementations;
-- sanitized case studies;
+- dated case studies, including retained failures and selected root-cause explanations;
 - public benchmarks where the conditions can be explained;
 - links to released public repositories and research material.
 
@@ -20,13 +20,13 @@ The public package that this portfolio is built from was explicitly scoped as a 
 
 To protect private implementation details and operational security, this portfolio does not publish:
 
-- detailed production subsystem boundaries or internal APIs;
+- production internal API definitions, exact integration contracts, or runtime assembly code;
 - production database schemas, table names, or exact query patterns;
 - exact provider routing, entitlement, or capability-selection logic;
 - raw SSR ordering, thresholds, weighting, or private assembly rules;
 - private prompts or identity-composition mechanics;
 - deployment scripts, environment configuration, operational runbooks, or private infrastructure paths;
-- current private defect lists, disconnected paths, or migration gaps;
+- nonpublic defect trackers, operational runbooks, or unpublished repair details; selected dated failure analyses already identified as public evidence remain intentionally published;
 - credentials, secrets, private endpoints, or user/customer data;
 - production conversations, memories, reflections, traces, or logs.
 
@@ -39,7 +39,7 @@ They are **not fragments intended to be combined into a clone of Nexus**.
 For example:
 
 - **Nexus Proof Runtime** demonstrates a receipt-backed authorization/execution/evidence pattern.
-- **Live Runtime Acceptance Rig** demonstrates safe live-boundary acceptance and evidence retention.
+- **Live Runtime Acceptance Rig** demonstrates safe live-boundary acceptance and evidence retention. Its repository is currently private; historical generic Apache-2.0 releases and existing grants remain distinct from private integration work.
 - **Nexus Mode Card Creator** demonstrates bounded behavioral-profile authoring.
 - **Nexus Memory Kernel** demonstrates scoped persistent memory, temporal recall, correction/supersession, provenance, and bounded memory-capability execution. It does **not** expose private memory-selection logic, SSR composition, production schemas/query logic, or the private general-purpose capability executor.
 - **Nexus Black-Box Validation Gateway** exposes a public challenge contract, BYO inference handoff, and sanitized evidence envelope for an opaque target. It does **not** expose private target composition, SSR internals, state-selection rules, production APIs, or the private adapter that translates public validation requests into Nexus behavior.
@@ -66,7 +66,7 @@ sanitary evidence envelope
 
 It does not publish the private translation or composition graph behind that opaque target.
 
-The current public gateway should therefore be read as a tested validation surface. Until a private production-facing adapter and synthetic Nexus tenant are connected and exercised, it is **not** evidence that current production Nexus has passed those black-box challenges.
+The gateway is a validation surface. The retained August 18, 2026 deployed-target campaign failed its fixed invariants; its passing subchecks and separate unseen challenge do not establish a validation-suite pass. See the retained evidence receipts for the dated result and its scope.
 
 ## Evidence language
 
@@ -83,7 +83,7 @@ The purpose of these distinctions is not to weaken the project history. It is to
 
 ## Licensing
 
-Separate public repositories retain their own licenses.
+The portfolio is governed by [LICENSE](LICENSE) and [RIGHTS.md](RIGHTS.md). Separate repositories retain their own licenses. The map, narrative and engineering pattern are credited to their documented authors; this is not a claim to exclusive ownership of general ideas or independent implementations.
 
 No license in a linked public artifact should be interpreted as granting rights to unpublished Nexus Synapse runtime code, private repositories, private data, prompts, schemas, or other material that is not actually published under that license.
 

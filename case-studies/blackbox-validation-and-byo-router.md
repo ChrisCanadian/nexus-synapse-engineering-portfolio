@@ -181,4 +181,4 @@ See also:
 - [Production Evidence Status](../docs/PRODUCTION_EVIDENCE_STATUS.md)
 - [Public Repository and Artifact Map](../docs/REPOSITORY_MAP.md)
 - [Public Boundary](../PUBLIC_BOUNDARY.md)
-- [Live Runtime Acceptance Rig](https://github.com/ChrisCanadian/Live-Runtime-Acceptance-Rig)
+- Live Runtime Acceptance Rig (private; see the public evidence index)

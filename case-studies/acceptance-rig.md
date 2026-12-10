@@ -1,8 +1,10 @@
 # Case Study — Live Runtime Acceptance Rig
 
+**Current access:** private as of December 10, 2026. Existing historical Apache-2.0 grants are preserved. This case study retains the generic verification contribution without publishing internal integration code.
+
 ## What it is
 
-[Live Runtime Acceptance Rig](https://github.com/ChrisCanadian/Live-Runtime-Acceptance-Rig) is a small Python framework for exercising a real application boundary, verifying durable effects in its backing store, and exporting reviewable evidence.
+Live Runtime Acceptance Rig (private; see the public evidence index) is a small Python framework for exercising a real application boundary, verifying durable effects in its backing store, and exporting reviewable evidence.
 
 It deliberately separates:
 
